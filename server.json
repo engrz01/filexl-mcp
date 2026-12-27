@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.filexl/filexl",
+  "title": "FileXL",
+  "description": "Send large files with a share link, manage uploads and read files sent to your Dropzone link.",
+  "version": "1.0.0",
+  "websiteUrl": "https://www.filexl.com/ai-agents-file-transfer/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.filexl.com/mcp.php",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer followed by your free FileXL API key (fxk_...) from https://www.filexl.com/api-keys.php",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
