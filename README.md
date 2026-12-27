@@ -1,5 +1,7 @@
 # FileXL MCP Server
 
+[![FileXL – Large File Transfer MCP connector – tool definition quality and endpoint health on Glama](https://glama.ai/mcp/connectors/com.filexl/filexl/badges/score.svg)](https://glama.ai/mcp/connectors/com.filexl/filexl)
+
 <!-- mcp-name: com.filexl/filexl -->
 
 **Let AI agents send large files, get share links and read files people sent to your Dropzone.**
